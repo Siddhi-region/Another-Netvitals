@@ -1,0 +1,13 @@
+alert_id	time	event	detail
+Q001	02-12-2026 02:30	notified (simulated)	urgent_review
+Q001	02-12-2026 02:35	acknowledged	
+Q001	02-12-2026 02:38	next step recorded	Phone check-in with patient (simulated)
+Q002	02-12-2026 17:00	notified (simulated)	review_high
+Q002	02-12-2026 17:15	reminder to backup contact (simulated)	not acknowledged after 15 min
+Q002	02-12-2026 17:20	acknowledged	
+Q002	02-12-2026 17:25	next step recorded	Ask patient to re-check the sensor (simulated)
+Q003	03-12-2026 15:45	notified (simulated)	review_high
+Q003	03-12-2026 16:00	reminder to backup contact (simulated)	not acknowledged after 15 min
+Q004	03-12-2026 21:00	notified (simulated)	data_unavailable
+Q004	03-12-2026 21:10	acknowledged	
+Q004	03-12-2026 21:12	next step recorded	Reviewed, no action needed
