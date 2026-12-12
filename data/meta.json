@@ -1,0 +1,41 @@
+{
+  "patient_id": "SIM-001",
+  "patient_name": "Patient A (synthetic)",
+  "caregiver_id": "CG-001",
+  "snack_time": "2026-12-02T16:30:00",
+  "next_steps": [
+    "Phone check-in with patient (simulated)",
+    "Contact the care team (simulated)",
+    "Ask patient to re-check the sensor (simulated)",
+    "Reviewed, no action needed"
+  ],
+  "thresholds": {
+    "low_urgent": 54,
+    "low": 70,
+    "high": 180,
+    "high_urgent": 250,
+    "meal_window_min": 180,
+    "fall_rate": -0.9,
+    "rise_rate": 1.5,
+    "ack_timeout_min": 15,
+    "reading_interval_min": 15
+  },
+  "meal_log_effect": {
+    "false_alert_readings_without_meal_log": 20,
+    "false_alert_readings_with_meal_log": 0
+  },
+  "consent": {
+    "monitored_signals": [
+      "glucose readings",
+      "meal log",
+      "missing-data status"
+    ],
+    "visible_to": [
+      "caregiver"
+    ],
+    "purpose": "Earlier visibility for the caregiver. Alerts are prompts for review, not diagnoses.",
+    "given_by": "Patient A (mock)",
+    "given_at": "2026-12-01T00:00:00",
+    "given": true
+  }
+}
