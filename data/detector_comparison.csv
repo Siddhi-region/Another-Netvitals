@@ -1,0 +1,5 @@
+detector	events_detected	avg_delay_min	false_alert_readings	false_alert_episodes
+Fixed rules	03-Mar	30	0	0
+Isolation Forest	02-Mar	37.5	5	3
+Rolling baseline	02-Mar	30	3	3
+Rules + Rolling	03-Mar	25	3	3
