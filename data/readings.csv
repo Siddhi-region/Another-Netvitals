@@ -1,0 +1,289 @@
+timestamp	day	glucose_clean	dq_status	event_label	rule_state	rule_reason	roll_state	roll_reason	alert_kind	ml_alert	ml_score	rate	roll_median	roll_std	mins_since_meal
+01-12-2026 00:00	1	117	ok	normal	normal	Within the expected range	no_baseline	Not enough clean history yet		FALSE					480
+01-12-2026 00:15	1	115	ok	normal	normal	Within the expected range	no_baseline	Not enough clean history yet		FALSE					480
+01-12-2026 00:30	1	118	ok	normal	normal	Within the expected range	no_baseline	Not enough clean history yet		FALSE		0.033333333			480
+01-12-2026 00:45	1	122	ok	normal	normal	Within the expected range	no_baseline	Not enough clean history yet		FALSE		0.233333333			480
+01-12-2026 01:00	1	116	ok	normal	normal	Within the expected range	no_baseline	Not enough clean history yet		FALSE		-0.066666667			480
+01-12-2026 01:15	1	116	ok	normal	normal	Within the expected range	no_baseline	Not enough clean history yet		FALSE		-0.2			480
+01-12-2026 01:30	1	124	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.117587464	0.266666667	116.5	2.503331114	480
+01-12-2026 01:45	1	121	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.199108913	0.166666667	117	3.401680257	480
+01-12-2026 02:00	1	116	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.168815924	-0.266666667	117.5	3.29230705	480
+01-12-2026 02:15	1	121	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.196349468	0	117	3.201562119	480
+01-12-2026 02:30	1	117	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.198316982	0.033333333	117.5	3.134042473	480
+01-12-2026 02:45	1	117	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.188546176	-0.133333333	117	3.012096823	480
+01-12-2026 03:00	1	120	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.189772021	0.1	117	2.902454552	480
+01-12-2026 03:15	1	112	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.128462762	-0.166666667	117.5	2.906367096	480
+01-12-2026 03:30	1	113	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.137344786	-0.233333333	117.5	3.33938844	480
+01-12-2026 03:45	1	118	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.182156068	0.2	117	3.679385654	480
+01-12-2026 04:00	1	116	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.192600705	0.1	117	3.449857265	480
+01-12-2026 04:15	1	122	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.182125524	0.133333333	117	3.449857265	480
+01-12-2026 04:30	1	117	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.206660128	0.033333333	117.5	3.629633924	480
+01-12-2026 04:45	1	115	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.1592462	-0.233333333	117	3.1188576	480
+01-12-2026 05:00	1	127	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.091620751	0.333333333	117	2.984810029	480
+01-12-2026 05:15	1	120	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.182744032	0.166666667	117	4.122186828	480
+01-12-2026 05:30	1	121	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.162610841	-0.2	117	4.063883797	480
+01-12-2026 05:45	1	115	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.161129047	-0.166666667	117.5	4.152399817	480
+01-12-2026 06:00	1	119	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.177896362	-0.066666667	117.5	4.242640687	480
+01-12-2026 06:15	1	121	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.17397972	0.2	117.5	4.209477042	480
+01-12-2026 06:30	1	116	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.187906054	-0.1	118.5	3.84550111	480
+01-12-2026 06:45	1	122	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.190867146	0.033333333	118.5	3.528026317	480
+01-12-2026 07:00	1	118	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.206321188	0.066666667	119.5	3.621275516	480
+01-12-2026 07:15	1	120	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.200831448	-0.066666667	119.5	3.502163833	480
+01-12-2026 07:30	1	118	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.20764466	0	119.5	3.414541098	480
+01-12-2026 07:45	1	128	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.116442773	0.266666667	119.5	3.366501646	480
+01-12-2026 08:00	1	120	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.102141324	0.066666667	120	3.895412998	0
+01-12-2026 08:15	1	148	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.047646994	0.666666667	120	3.298300756	15
+01-12-2026 08:30	1	172	ok	normal	normal	Within the expected range	expected_meal_rise	Rapid rise within the window after a logged meal		FALSE	0.033395951	1.733333333	120	8.778417059	30
+01-12-2026 08:45	1	173	ok	normal	normal	Within the expected range	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.106594428	0.833333333	120	16.82237867	45
+01-12-2026 09:00	1	180	ok	normal	normal	Within the expected range	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.110182026	0.266666667	120.5	21.04594541	60
+01-12-2026 09:15	1	169	ok	normal	normal	Within the expected range	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.149529567	-0.133333333	121.5	24.84253439	75
+01-12-2026 09:30	1	168	ok	normal	normal	Within the expected range	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.146967805	-0.4	125	25.98717632	90
+01-12-2026 09:45	1	169	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.151654681	0	138	25.89606265	105
+01-12-2026 10:00	1	165	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.159849051	-0.1	158	25.70977293	120
+01-12-2026 10:15	1	157	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.177669793	-0.4	166.5	24.16044852	135
+01-12-2026 10:30	1	150	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.174276584	-0.5	166.5	21.89004894	150
+01-12-2026 10:45	1	145	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.181258792	-0.4	166.5	18.59679836	165
+01-12-2026 11:00	1	135	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.16565511	-0.5	166.5	16.62601102	180
+01-12-2026 11:15	1	134	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.161908292	-0.366666667	166.5	13.67451733	195
+01-12-2026 11:30	1	131	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.166795012	-0.133333333	166.5	15.36894744	210
+01-12-2026 11:45	1	134	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.176406504	0	161	16.88104549	225
+01-12-2026 12:00	1	128	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.198842814	-0.1	153.5	17.13294717	240
+01-12-2026 12:15	1	118	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.131908118	-0.533333333	147.5	16.25996198	255
+01-12-2026 12:30	1	124	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.118940885	-0.133333333	140	17.12786141	0
+01-12-2026 12:45	1	166	ok	normal	normal	Within the expected range	expected_meal_rise	Rapid rise within the window after a logged meal		FALSE	0.053813841	1.6	134.5	16.33085943	15
+01-12-2026 13:00	1	191	ok	normal	expected_meal_rise	Glucose 191 is above 180, within 180 min of a logged meal	expected_meal_rise	Rapid rise within the window after a logged meal		TRUE	-0.01224225	2.233333333	134.5	15.8771324	30
+01-12-2026 13:15	1	207	ok	normal	expected_meal_rise	Glucose 207 is above 180, within 180 min of a logged meal	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.001513361	1.366666667	134.5	20.58739685	45
+01-12-2026 13:30	1	211	ok	normal	expected_meal_rise	Glucose 211 is above 180, within 180 min of a logged meal	expected_meal_rise	Above recent baseline, within the window after a logged meal		TRUE	-0.005365553	0.666666667	134.5	27.59926986	60
+01-12-2026 13:45	1	207	ok	normal	expected_meal_rise	Glucose 207 is above 180, within 180 min of a logged meal	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.017186174	0	134.5	33.2565783	75
+01-12-2026 14:00	1	193	ok	normal	expected_meal_rise	Glucose 193 is above 180, within 180 min of a logged meal	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.026091641	-0.6	134.5	36.70727779	90
+01-12-2026 14:15	1	186	ok	normal	expected_meal_rise	Glucose 186 is above 180, within 180 min of a logged meal	normal	In line with recent readings		FALSE	0.031200619	-0.7	150	37.33630941	105
+01-12-2026 14:30	1	181	ok	normal	expected_meal_rise	Glucose 181 is above 180, within 180 min of a logged meal	normal	In line with recent readings		FALSE	0.067922797	-0.4	176	36.80497331	120
+01-12-2026 14:45	1	174	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.085827803	-0.4	183.5	35.23815081	135
+01-12-2026 15:00	1	160	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.089473307	-0.7	183.5	33.31074993	150
+01-12-2026 15:15	1	154	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.096543945	-0.666666667	183.5	30.46756845	165
+01-12-2026 15:30	1	143	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.125187471	-0.566666667	183.5	25.56097878	180
+01-12-2026 15:45	1	136	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.097566545	-0.6	183.5	22.17475359	195
+01-12-2026 16:00	1	139	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.124520707	-0.133333333	183.5	25.47532972	210
+01-12-2026 16:15	1	137	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.109293358	0.033333333	177.5	27.5123939	225
+01-12-2026 16:30	1	127	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.117598025	-0.4	167	27.35775886	240
+01-12-2026 16:45	1	128	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.149760189	-0.3	157	26.1931925	255
+01-12-2026 17:00	1	123	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.159787489	-0.133333333	148.5	23.48242412	270
+01-12-2026 17:15	1	117	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.144075997	-0.366666667	141	21.77154106	285
+01-12-2026 17:30	1	118	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.1581307	-0.166666667	138	20.16353595	300
+01-12-2026 17:45	1	122	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.133025032	0.166666667	136.5	17.46164628	315
+01-12-2026 18:00	1	115	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.151496433	-0.1	132	13.77965122	330
+01-12-2026 18:15	1	120	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.150443854	-0.066666667	127.5	11.96554397	345
+01-12-2026 18:30	1	103	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.035549405	-0.4	125	9.519915329	360
+01-12-2026 18:45	1	115	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.142701331	-0.166666667	122.5	10.40214139	375
+01-12-2026 19:00	1	112	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.081915307	0.3	121	9.908673886	390
+01-12-2026 19:15	1	110	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.111198582	-0.166666667	119	8.687765692	405
+01-12-2026 19:30	1	112	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.081618557	0	117.5	7.179516317	0
+01-12-2026 19:45	1	135	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.054638376	0.833333333	116	6.662309182	15
+01-12-2026 20:00	1	159	ok	normal	normal	Within the expected range	expected_meal_rise	Rapid rise within the window after a logged meal		FALSE	0.049166821	1.566666667	116	7.963933854	30
+01-12-2026 20:15	1	170	ok	normal	normal	Within the expected range	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.09414661	1.166666667	116	14.55293368	45
+01-12-2026 20:30	1	177	ok	normal	normal	Within the expected range	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.102456684	0.6	116.5	20.45893892	60
+01-12-2026 20:45	1	167	ok	normal	normal	Within the expected range	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.143970864	-0.1	117.5	25.32994395	75
+01-12-2026 21:00	1	163	ok	normal	normal	Within the expected range	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.134651696	-0.466666667	117.5	27.41750713	90
+01-12-2026 21:15	1	159	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.1573383	-0.266666667	127.5	28.05986566	105
+01-12-2026 21:30	1	159	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.14948006	-0.133333333	147	28.18069401	120
+01-12-2026 21:45	1	152	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.17184152	-0.233333333	159	26.02038828	135
+01-12-2026 22:00	1	144	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.178046989	-0.5	159	24.29911459	150
+01-12-2026 22:15	1	143	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.187823851	-0.3	159	21.60580029	165
+01-12-2026 22:30	1	137	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.191850186	-0.233333333	159	17.72175516	180
+01-12-2026 22:45	1	138	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.177199501	-0.166666667	159	13.35159734	195
+01-12-2026 23:00	1	128	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.167049789	-0.3	159	12.95680469	210
+01-12-2026 23:15	1	127	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.186139231	-0.366666667	155.5	15.13850199	225
+01-12-2026 23:30	1	125	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.195504877	-0.1	148	15.84297952	240
+01-12-2026 23:45	1	119	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.176521496	-0.266666667	143.5	14.70827432	255
+02-12-2026 00:00	2	124	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.173737519	-0.033333333	140.5	14.75763798	270
+02-12-2026 00:15	2	123	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.141989077	0.133333333	137.5	13.77387734	285
+02-12-2026 00:30	2	122	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.165465691	-0.066666667	132.5	12.63802583	300
+02-12-2026 00:45	2	120	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.16337737	-0.1	127.5	10.57297871	315
+02-12-2026 01:00	2	115	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.140717233	-0.233333333	126	8.932406103	330
+02-12-2026 01:15	2	118	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.154635704	-0.066666667	124.5	8.465169278	345
+02-12-2026 01:30	2	118	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.149211291	0.1	123.5	7.06249162	360
+02-12-2026 01:45	2	116	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.147351542	-0.066666667	122.5	6.111960455	375
+02-12-2026 02:00	2	119	ok	low_event	normal	Within the expected range	normal	In line with recent readings		FALSE	0.168826354	0.033333333	121	4.245318277	390
+02-12-2026 02:15	2	104	ok	low_event	normal	Within the expected range	normal	In line with recent readings		FALSE	0.046067464	-0.4	119.5	3.705033431	405
+02-12-2026 02:30	2	92	ok	low_event	normal	Within the expected range	rapid_fall	Glucose is falling fast (-27 mg/dL in 30 min), currently 92	rapid_fall	FALSE	0.008979851	-0.9	119	5.534328133	420
+02-12-2026 02:45	2	68	ok	low_event	review_low	Glucose 68 is below 70 (low limit)	rapid_fall	Glucose is falling fast (-36 mg/dL in 30 min), currently 68	review_low	TRUE	-0.024887423	-1.2	118.5	9.103778769	435
+02-12-2026 03:00	2	51	ok	low_event	urgent_review	Glucose 51 is below 54 (urgent low limit)	rapid_fall	Glucose is falling fast (-41 mg/dL in 30 min), currently 51	urgent_review	TRUE	-0.025281292	-1.366666667	118	16.43974305	450
+02-12-2026 03:15	2	67	ok	low_event	review_low	Glucose 67 is below 70 (low limit)	normal	In line with recent readings	review_low	TRUE	-0.001328566	-0.033333333	117	23.44238585	465
+02-12-2026 03:30	2	77	ok	low_event	normal	Within the expected range	normal	In line with recent readings		TRUE	-0.024798319	0.866666667	115.5	25.15346834	480
+02-12-2026 03:45	2	103	ok	low_event	normal	Within the expected range	normal	In line with recent readings		TRUE	-0.017628952	1.2	109.5	25.06521796	480
+02-12-2026 04:00	2	120	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.018057944	1.433333333	103.5	24.11462526	480
+02-12-2026 04:15	2	130	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.024279619	0.9	103.5	24.51885484	480
+02-12-2026 04:30	2	120	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.093853937	0	103.5	25.70977293	480
+02-12-2026 04:45	2	122	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.071571657	-0.266666667	103.5	25.86371625	480
+02-12-2026 05:00	2	121	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.094611129	0.033333333	103.5	26.31323552	480
+02-12-2026 05:15	2	116	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.082240536	-0.2	103.5	26.4659587	480
+02-12-2026 05:30	2	126	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.062270003	0.166666667	109.5	26.93918516	480
+02-12-2026 05:45	2	124	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.066979962	0.266666667	118	27.91586385	480
+02-12-2026 06:00	2	124	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.100929221	-0.066666667	120	26.40061409	480
+02-12-2026 06:15	2	117	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.110384592	-0.233333333	120.5	20.13815916	480
+02-12-2026 06:30	2	127	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.109391141	0.1	120.5	14.15070402	480
+02-12-2026 06:45	2	115	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.14102564	-0.066666667	121.5	6.926015952	480
+02-12-2026 07:00	2	123	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.154811941	-0.133333333	121.5	4.589183594	480
+02-12-2026 07:15	2	129	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.094681804	0.466666667	122.5	4.561864319	480
+02-12-2026 07:30	2	117	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.147775969	-0.2	122.5	4.410730717	480
+02-12-2026 07:45	2	118	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.129173794	-0.366666667	122.5	4.614699833	480
+02-12-2026 08:00	2	121	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.098709098	0.133333333	122	4.737823308	0
+02-12-2026 08:15	2	150	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.04297531	1.066666667	122	4.737823308	15
+02-12-2026 08:30	2	163	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.057876244	1.4	123.5	9.23555383	30
+02-12-2026 08:45	2	178	ok	normal	normal	Within the expected range	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.088129086	0.933333333	123.5	14.53105348	45
+02-12-2026 09:00	2	175	ok	normal	normal	Within the expected range	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.118689897	0.4	123.5	20.52862008	60
+02-12-2026 09:15	2	179	ok	normal	normal	Within the expected range	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.124787534	0.033333333	125	23.78104032	75
+02-12-2026 09:30	2	170	ok	normal	normal	Within the expected range	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.149306742	-0.166666667	128	25.89884167	90
+02-12-2026 09:45	2	175	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.138776358	-0.133333333	139.5	26.71000267	105
+02-12-2026 10:00	2	159	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.167959373	-0.366666667	156.5	26.22917644	120
+02-12-2026 10:15	2	155	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.141814444	-0.666666667	161	24.90649179	135
+02-12-2026 10:30	2	154	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.177801816	-0.166666667	161	23.74868417	150
+02-12-2026 10:45	2	141	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.17697755	-0.466666667	161	20.55351478	165
+02-12-2026 11:00	2	141	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.18117213	-0.433333333	161	17.28898756	180
+02-12-2026 11:15	2	142	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.158021811	0.033333333	161	13.79942906	195
+02-12-2026 11:30	2	126	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.14272609	-0.5	161	14.58517304	210
+02-12-2026 11:45	2	130	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.189930371	-0.4	157	17.70186602	225
+02-12-2026 12:00	2	128	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.16756078	0.066666667	154.5	18.16819565	240
+02-12-2026 12:15	2	128	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.186217343	-0.066666667	148	18.27566688	255
+02-12-2026 12:30	2	117	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.098899131	-0.366666667	141.5	16.78811809	0
+02-12-2026 12:45	2	163	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.072422402	1.166666667	141	16.80007215	15
+02-12-2026 13:00	2	196	ok	normal	expected_meal_rise	Glucose 196 is above 180, within 180 min of a logged meal	expected_meal_rise	Rapid rise within the window after a logged meal		TRUE	-0.022668471	2.633333333	141	14.85893263	30
+02-12-2026 13:15	2	205	ok	normal	expected_meal_rise	Glucose 205 is above 180, within 180 min of a logged meal	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.010879009	1.4	141	21.45802809	45
+02-12-2026 13:30	2	208	ok	normal	expected_meal_rise	Glucose 208 is above 180, within 180 min of a logged meal	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.030603006	0.4	141	27.82235312	60
+02-12-2026 13:45	2	205	ok	normal	expected_meal_rise	Glucose 205 is above 180, within 180 min of a logged meal	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.033345595	0	141	32.8646213	75
+02-12-2026 14:00	2	193	ok	normal	expected_meal_rise	Glucose 193 is above 180, within 180 min of a logged meal	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.043554978	-0.5	141.5	35.95061849	90
+02-12-2026 14:15	2	189	ok	normal	expected_meal_rise	Glucose 189 is above 180, within 180 min of a logged meal	normal	In line with recent readings		FALSE	0.044588876	-0.533333333	152.5	36.91298121	105
+02-12-2026 14:30	2	181	ok	normal	expected_meal_rise	Glucose 181 is above 180, within 180 min of a logged meal	normal	In line with recent readings		FALSE	0.060497557	-0.4	176	37.11978971	120
+02-12-2026 14:45	2	167	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.068881117	-0.733333333	185	35.11830654	135
+02-12-2026 15:00	2	169	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.117608062	-0.4	185	32.81167568	150
+02-12-2026 15:15	2	156	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.128491445	-0.366666667	185	29.64371772	165
+02-12-2026 15:30	2	142	ok	normal	normal	Within the expected range	rapid_fall	Glucose is falling fast (-27 mg/dL in 30 min), currently 142		FALSE	0.096883705	-0.9	185	26.37994532	180
+02-12-2026 15:45	2	144	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.135779741	-0.4	185	21.58211942	195
+02-12-2026 16:00	2	132	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.116168117	-0.333333333	185	23.63532923	210
+02-12-2026 16:15	2	135	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.140894654	-0.3	175	26.62577357	225
+02-12-2026 16:30	2	132	ok	unlogged_rise	normal	Within the expected range	normal	In line with recent readings		FALSE	0.122248718	0	168	26.94255955	240
+02-12-2026 16:45	2	169	ok	unlogged_rise	normal	Within the expected range	normal	In line with recent readings		FALSE	0.048381892	1.133333333	161.5	25.69562514	255
+02-12-2026 17:00	2	200	ok	unlogged_rise	review_high	Glucose 200 is above 180, 4.5 h after the last logged meal. Was another meal eaten?	rapid_rise_unlogged	Glucose is rising fast (+68 mg/dL in 30 min) and no recent meal is logged. Was a meal eaten?	review_high	TRUE	-0.021969136	2.266666667	161.5	22.07614234	270
+02-12-2026 17:15	2	208	ok	unlogged_rise	review_high	Glucose 208 is above 180, 4.8 h after the last logged meal. Was another meal eaten?	above_baseline	Glucose 208 is 46 mg/dL above this patient's recent level	review_high	FALSE	0.00671013	1.3	161.5	23.1215497	285
+02-12-2026 17:30	2	210	ok	unlogged_rise	review_high	Glucose 210 is above 180, 5.0 h after the last logged meal. Was another meal eaten?	above_baseline	Glucose 210 is 48 mg/dL above this patient's recent level	review_high	FALSE	0.020001733	0.333333333	161.5	25.80741613	300
+02-12-2026 17:45	2	211	ok	unlogged_rise	review_high	Glucose 211 is above 180, 5.2 h after the last logged meal. Was another meal eaten?	above_baseline	Glucose 211 is 50 mg/dL above this patient's recent level	review_high	FALSE	0.012729439	0.1	161.5	28.98693541	315
+02-12-2026 18:00	2	195	ok	unlogged_rise	review_high	Glucose 195 is above 180, 5.5 h after the last logged meal. Was another meal eaten?	normal	In line with recent readings	review_high	FALSE	0.032587202	-0.5	162.5	32.06621936	330
+02-12-2026 18:15	2	185	ok	unlogged_rise	review_high	Glucose 185 is above 180, 5.8 h after the last logged meal. Was another meal eaten?	normal	In line with recent readings	review_high	FALSE	0.015858127	-0.866666667	162.5	33.05230015	345
+02-12-2026 18:30	2	175	ok	unlogged_rise	normal	Within the expected range	normal	In line with recent readings		FALSE	0.025903745	-0.666666667	177	33.0356786	360
+02-12-2026 18:45	2	167	ok	unlogged_rise	normal	Within the expected range	normal	In line with recent readings		FALSE	0.041928335	-0.6	180	31.66395523	375
+02-12-2026 19:00	2	162	ok	unlogged_rise	normal	Within the expected range	normal	In line with recent readings		FALSE	0.058112224	-0.433333333	180	30.30589002	390
+02-12-2026 19:15	2	156	ok	unlogged_rise	normal	Within the expected range	normal	In line with recent readings		FALSE	0.075301218	-0.366666667	180	27.39096843	405
+02-12-2026 19:30	2	149	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.110298032	-0.433333333	180	24.87361996	0
+02-12-2026 19:45	2	177	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.073304264	0.7	180	22.17748654	15
+02-12-2026 20:00	2	186	ok	normal	expected_meal_rise	Glucose 186 is above 180, within 180 min of a logged meal	normal	In line with recent readings		FALSE	0.039320065	1.233333333	181	21.8609587	30
+02-12-2026 20:15	2	196	ok	normal	expected_meal_rise	Glucose 196 is above 180, within 180 min of a logged meal	normal	In line with recent readings		FALSE	0.062108256	0.633333333	181	21.23087375	45
+02-12-2026 20:30	2	188	ok	normal	expected_meal_rise	Glucose 188 is above 180, within 180 min of a logged meal	normal	In line with recent readings		FALSE	0.102328868	0.066666667	181	20.13646624	60
+02-12-2026 20:45	2	195	ok	normal	expected_meal_rise	Glucose 195 is above 180, within 180 min of a logged meal	normal	In line with recent readings		FALSE	0.089009482	-0.033333333	181	18.13313558	75
+02-12-2026 21:00	2	180	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.119197089	-0.266666667	181	16.02531142	90
+02-12-2026 21:15	2	168	ok	normal	normal	Within the expected range	rapid_fall	Glucose is falling fast (-27 mg/dL in 30 min), currently 168		FALSE	0.112518614	-0.9	178.5	15.1016756	105
+02-12-2026 21:30	2	160	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.12474358	-0.666666667	176	15.011864	120
+02-12-2026 21:45	2	160	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.160133904	-0.266666667	172.5	15.61661896	135
+02-12-2026 22:00	2	150	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.173419077	-0.333333333	172.5	16.01396171	150
+02-12-2026 22:15	2	148	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.170447389	-0.4	172.5	17.10639611	165
+02-12-2026 22:30	2	143	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.177202581	-0.233333333	172.5	17.9264068	180
+02-12-2026 22:45	2	137	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.162784162	-0.366666667	172.5	18.67647199	195
+02-12-2026 23:00	2	130	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.152216516	-0.433333333	164	20.92609651	210
+02-12-2026 23:15	2	124	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.138572936	-0.433333333	160	22.62122227	225
+02-12-2026 23:30	2	126	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.171446317	-0.133333333	155	22.59709689	240
+02-12-2026 23:45	2	129	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.141098866	0.166666667	149	21.92186538	255
+03-12-2026 00:00	3	125	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.174029715	-0.033333333	145.5	18.01577591	270
+03-12-2026 00:15	3	118	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.162955105	-0.366666667	140	15.46452441	285
+03-12-2026 00:30	3	122	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.170665631	-0.1	133.5	14.42535646	300
+03-12-2026 00:45	3	123	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.140092668	0.166666667	129.5	13.15179444	315
+03-12-2026 01:00	3	117	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.156778402	-0.166666667	127.5	10.69515608	330
+03-12-2026 01:15	3	121	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.152083838	-0.066666667	125.5	9.624778628	345
+03-12-2026 01:30	3	121	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.142174082	0.133333333	124.5	7.593358342	360
+03-12-2026 01:45	3	115	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.13731979	-0.2	123.5	5.567083998	375
+03-12-2026 02:00	3	121	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.16349207	0	122.5	4.581749037	390
+03-12-2026 02:15	3	122	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.144288502	0.233333333	121.5	3.950450684	405
+03-12-2026 02:30	3	124	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.157579016	0.1	121.5	3.892494721	420
+03-12-2026 02:45	3	124	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.163341542	0.066666667	121.5	3.729489363	435
+03-12-2026 03:00	3	115	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.126197528	-0.3	121.5	3.028901191	450
+03-12-2026 03:15	3	117	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.158768893	-0.233333333	121	3.222788177	465
+03-12-2026 03:30	3	122	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.171581193	0.233333333	121	3.298300756	480
+03-12-2026 03:45	3	122	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.18192386	0.166666667	121	3.298300756	480
+03-12-2026 04:00	3	122	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.187041148	0	121	3.232177238	480
+03-12-2026 04:15	3	136	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.067676001	0.466666667	121.5	3.1188576	480
+03-12-2026 04:30	3	123	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.158845988	0.033333333	122	5.462683323	480
+03-12-2026 04:45	3	125	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.11470038	-0.366666667	122	5.468227789	480
+03-12-2026 05:00	3	125	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.147811215	0.066666667	122	5.065480324	480
+03-12-2026 05:15	3	123	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.156704761	-0.066666667	122.5	5.071459057	480
+03-12-2026 05:30	3	120	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.16015752	-0.166666667	123	5.060243137	480
+03-12-2026 05:45	3	124	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.156043929	0.033333333	122.5	5.131601439	480
+03-12-2026 06:00	3		implausible	sensor_error	data_issue	Reading looks like a sensor error and was not used	implausible	Data issue - not assessed		FALSE			122.5	5.131601439	480
+03-12-2026 06:15	3	120	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.163931909	-0.133333333	123	4.719399037	480
+03-12-2026 06:30	3	119	ok	normal	normal	Within the expected range	no_baseline	Not enough clean history yet		FALSE			123	4.37762908	480
+03-12-2026 06:45	3	121	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.174791373	0.033333333	123	4.590504033	480
+03-12-2026 07:00	3	130	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.095090281	0.366666667	123	4.633867421	480
+03-12-2026 07:15	3	113	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.103395535	-0.266666667	123	4.996362313	480
+03-12-2026 07:30	3	123	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.141946922	-0.233333333	123	4.323298404	480
+03-12-2026 07:45	3	114	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.133978408	0.033333333	123	4.323298404	480
+03-12-2026 08:00	3	118	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.103296263	-0.166666667	121	4.826065591	0
+03-12-2026 08:15	3	156	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.029389409	1.4	120	4.719399037	15
+03-12-2026 08:30	3	169	ok	normal	normal	Within the expected range	expected_meal_rise	Rapid rise within the window after a logged meal		FALSE	0.049859415	1.7	120	11.7504352	30
+03-12-2026 08:45	3	173	ok	normal	normal	Within the expected range	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.112838607	0.566666667	121	17.95803188	45
+03-12-2026 09:00	3	176	ok	normal	normal	Within the expected range	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.117216443	0.233333333	121	22.41549789	60
+03-12-2026 09:15	3	180	ok	normal	normal	Within the expected range	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.111298544	0.233333333	122	24.80835636	75
+03-12-2026 09:30	3	171	ok	normal	normal	Within the expected range	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.139056608	-0.166666667	126.5	27.21964531	90
+03-12-2026 09:45	3	169	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.150870784	-0.366666667	143	27.53620207	105
+03-12-2026 10:00	3	162	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.165296264	-0.3	162.5	27.16392438	120
+03-12-2026 10:15	3		implausible	sensor_error	data_issue	Reading looks like a sensor error and was not used	implausible	Data issue - not assessed		FALSE			165.5	26.65946873	135
+03-12-2026 10:30	3	159	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.16855457	-0.1	169	24.81678318	150
+03-12-2026 10:45	3	148	ok	normal	normal	Within the expected range	no_baseline	Not enough clean history yet		FALSE			169	22.34644572	165
+03-12-2026 11:00	3	132	ok	normal	normal	Within the expected range	rapid_fall	Glucose is falling fast (-27 mg/dL in 30 min), currently 132		FALSE	0.122553334	-0.9	169	17.31158309	180
+03-12-2026 11:15	3	138	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.168718434	-0.333333333	169	13.94860697	195
+03-12-2026 11:30	3	130	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.158014729	-0.066666667	169	15.80736307	210
+03-12-2026 11:45	3	133	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.185706355	-0.166666667	162	18.16590212	225
+03-12-2026 12:00	3	124	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.156048126	-0.2	159	18.85350221	240
+03-12-2026 12:15	3	124	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.175953183	-0.3	148	19.39728191	255
+03-12-2026 12:30	3	124	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.111794846	0	138	17.92408233	0
+03-12-2026 12:45	3	171	ok	normal	normal	Within the expected range	expected_meal_rise	Rapid rise within the window after a logged meal		FALSE	0.053049328	1.566666667	133	16.53536156	15
+03-12-2026 13:00	3	189	ok	normal	expected_meal_rise	Glucose 189 is above 180, within 180 min of a logged meal	expected_meal_rise	Rapid rise within the window after a logged meal		TRUE	-0.003736163	2.166666667	133	16.89001857	30
+03-12-2026 13:15	3	203	ok	normal	expected_meal_rise	Glucose 203 is above 180, within 180 min of a logged meal	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.021432831	1.066666667	133	21.63078614	45
+03-12-2026 13:30	3	205	ok	high_not_recovering	expected_meal_rise	Glucose 205 is above 180, within 180 min of a logged meal	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.035332521	0.533333333	135.5	26.94930707	60
+03-12-2026 13:45	3	209	ok	high_not_recovering	expected_meal_rise	Glucose 209 is above 180, within 180 min of a logged meal	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.011615308	0.2	135.5	31.54830351	75
+03-12-2026 14:00	3	221	ok	high_not_recovering	expected_meal_rise	Glucose 221 is above 180, within 180 min of a logged meal	expected_meal_rise	Above recent baseline, within the window after a logged meal		TRUE	-0.03267054	0.533333333	135.5	35.54979436	90
+03-12-2026 14:15	3	216	ok	high_not_recovering	expected_meal_rise	Glucose 216 is above 180, within 180 min of a logged meal	expected_meal_rise	Above recent baseline, within the window after a logged meal		TRUE	-0.023518478	0.233333333	154.5	39.01310968	105
+03-12-2026 14:30	3	209	ok	high_not_recovering	expected_meal_rise	Glucose 209 is above 180, within 180 min of a logged meal	normal	In line with recent readings		FALSE	0.023550149	-0.4	180	40.70319398	120
+03-12-2026 14:45	3	219	ok	high_not_recovering	expected_meal_rise	Glucose 219 is above 180, within 180 min of a logged meal	normal	In line with recent readings		FALSE	0.00290121	0.1	196	39.89379841	135
+03-12-2026 15:00	3	224	ok	high_not_recovering	expected_meal_rise	Glucose 224 is above 180, within 180 min of a logged meal	normal	In line with recent readings		TRUE	-0.011933147	0.5	204	38.9183294	150
+03-12-2026 15:15	3	221	ok	high_not_recovering	expected_meal_rise	Glucose 221 is above 180, within 180 min of a logged meal	normal	In line with recent readings		FALSE	0.012018866	0.066666667	207	35.32661457	165
+03-12-2026 15:30	3	212	ok	high_not_recovering	expected_meal_rise	Glucose 212 is above 180, within 180 min of a logged meal	normal	In line with recent readings		FALSE	0.063786962	-0.4	209	28.6021561	180
+03-12-2026 15:45	3	219	ok	high_not_recovering	review_high	Glucose 219 is above 180, 3.2 h after the last logged meal. Was another meal eaten?	normal	In line with recent readings	review_high	FALSE	0.062957932	-0.066666667	210.5	15.2561463	195
+03-12-2026 16:00	3	212	ok	high_not_recovering	review_high	Glucose 212 is above 180, 3.5 h after the last logged meal. Was another meal eaten?	normal	In line with recent readings	review_high	FALSE	0.055526144	0	214	9.982939993	210
+03-12-2026 16:15	3	191	ok	high_not_recovering	review_high	Glucose 191 is above 180, 3.8 h after the last logged meal. Was another meal eaten?	rapid_fall	Glucose is falling fast (-28 mg/dL in 30 min), currently 191	review_high	FALSE	0.038075668	-0.933333333	214	6.820201721	225
+03-12-2026 16:30	3	183	ok	high_not_recovering	review_high	Glucose 183 is above 180, 4.0 h after the last logged meal. Was another meal eaten?	rapid_fall	Glucose is falling fast (-29 mg/dL in 30 min), currently 183	review_high	FALSE	0.042679954	-0.966666667	214	9.103778769	240
+03-12-2026 16:45	3	172	ok	high_not_recovering	normal	Within the expected range	normal	In line with recent readings		FALSE	0.044492418	-0.633333333	214	12.48514269	255
+03-12-2026 17:00	3	153	ok	high_not_recovering	normal	Within the expected range	rapid_fall	Glucose is falling fast (-30 mg/dL in 30 min), currently 153		FALSE	0.055556001	-1	214	16.90145233	270
+03-12-2026 17:15	3	146	ok	high_not_recovering	normal	Within the expected range	normal	In line with recent readings		FALSE	0.051237767	-0.866666667	212	22.65736217	285
+03-12-2026 17:30	3	122	ok	high_not_recovering	normal	Within the expected range	rapid_fall	Glucose is falling fast (-31 mg/dL in 30 min), currently 122		FALSE	0.033654396	-1.033333333	210.5	27.40313519	300
+03-12-2026 17:45	3	121	ok	high_not_recovering	normal	Within the expected range	normal	In line with recent readings		FALSE	0.004518034	-0.833333333	201.5	34.46605708	315
+03-12-2026 18:00	3	114	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.002782132	-0.266666667	187	38.24403301	330
+03-12-2026 18:15	3	109	ok	normal	normal	Within the expected range	normal	In line with recent readings		TRUE	-0.019830376	-0.4	177.5	40.21947365	345
+03-12-2026 18:30	3	120	ok	normal	normal	Within the expected range	normal	In line with recent readings		TRUE	-0.005258515	0.2	162.5	40.847462	360
+03-12-2026 18:45	3	106	ok	normal	normal	Within the expected range	normal	In line with recent readings		TRUE	-0.017293398	-0.1	149.5	39.38812311	375
+03-12-2026 19:00	3	109	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.014742643	-0.366666667	134	36.11125486	390
+03-12-2026 19:15	3	112	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.033867107	0.2	121.5	30.78025735	405
+03-12-2026 19:30	3	117	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.06696394	0.266666667	120.5	26.34891177	0
+03-12-2026 19:45	3	137	ok	normal	normal	Within the expected range	normal	In line with recent readings		FALSE	0.068512888	0.833333333	118.5	20.69456816	15
+03-12-2026 20:00	3	164	ok	normal	normal	Within the expected range	expected_meal_rise	Rapid rise within the window after a logged meal		FALSE	0.067061814	1.566666667	118.5	15.2245814	30
+03-12-2026 20:15	3	169	ok	normal	normal	Within the expected range	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.102748797	1.066666667	118.5	17.4223385	45
+03-12-2026 20:30	3	167	ok	normal	normal	Within the expected range	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.130251343	0.1	118.5	21.05836046	60
+03-12-2026 20:45	3	171	ok	normal	normal	Within the expected range	expected_meal_rise	Above recent baseline, within the window after a logged meal		FALSE	0.131346079	0.066666667	118.5	24.24168086	75
+03-12-2026 21:00	3		data_unavailable	missing_data	data_unavailable	No valid readings for 45+ minutes	data_unavailable	Data issue - not assessed	data_unavailable	FALSE			118.5	26.93581034	90
+03-12-2026 21:15	3		data_unavailable	missing_data	data_unavailable	No valid readings for 45+ minutes	data_unavailable	Data issue - not assessed	data_unavailable	FALSE			120	27.55094455	105
+03-12-2026 21:30	3		data_unavailable	missing_data	data_unavailable	No valid readings for 45+ minutes	data_unavailable	Data issue - not assessed	data_unavailable	FALSE			128.5	27.62366136	120
+03-12-2026 21:45	3		data_unavailable	missing_data	data_unavailable	No valid readings for 45+ minutes	data_unavailable	Data issue - not assessed	data_unavailable	FALSE			137	28.589528	135
+03-12-2026 22:00	3		data_unavailable	missing_data	data_unavailable	No valid readings for 45+ minutes	data_unavailable	Data issue - not assessed	data_unavailable	FALSE			150.5	27.53050256	150
+03-12-2026 22:15	3		data_unavailable	missing_data	data_unavailable	No valid readings for 45+ minutes	data_unavailable	Data issue - not assessed	data_unavailable	FALSE			164	25.70621566	165
+03-12-2026 22:30	3		data_unavailable	missing_data	data_unavailable	No valid readings for 45+ minutes	data_unavailable	Data issue - not assessed	data_unavailable	FALSE			165.5	22.09449404	180
+03-12-2026 22:45	3		data_unavailable	missing_data	data_unavailable	No valid readings for 45+ minutes	data_unavailable	Data issue - not assessed	data_unavailable	FALSE					195
+03-12-2026 23:00	3	139	ok	normal	normal	Within the expected range	no_baseline	Not enough clean history yet		FALSE					210
+03-12-2026 23:15	3	120	ok	normal	normal	Within the expected range	no_baseline	Not enough clean history yet		FALSE					225
+03-12-2026 23:30	3	126	ok	normal	normal	Within the expected range	no_baseline	Not enough clean history yet		FALSE		-0.433333333			240
+03-12-2026 23:45	3	127	ok	normal	normal	Within the expected range	no_baseline	Not enough clean history yet		FALSE		0.233333333			255
