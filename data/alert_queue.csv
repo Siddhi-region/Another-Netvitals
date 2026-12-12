@@ -1,0 +1,5 @@
+created_at	end	kind	severity	reason	alert_id	level	status	acknowledged_at	recorded_at	next_step	reminder_at	minutes_to_ack
+02-12-2026 02:30	02-12-2026 03:15	urgent_review	3	Glucose 51 is below 54 (urgent low limit)	Q001	priority	recorded	02-12-2026 02:35	02-12-2026 02:38	Phone check-in with patient (simulated)		5
+02-12-2026 17:00	02-12-2026 18:15	review_high	1	Glucose 200 is above 180, 4.5 h after the last logged meal. Was another meal eaten?	Q002	review	recorded	02-12-2026 17:20	02-12-2026 17:25	Ask patient to re-check the sensor (simulated)	02-12-2026 17:15	20
+03-12-2026 15:45	03-12-2026 16:30	review_high	1	Glucose 219 is above 180, 3.2 h after the last logged meal. Was another meal eaten?	Q003	review	escalated (simulated)				03-12-2026 16:00	
+03-12-2026 21:00	03-12-2026 22:45	data_unavailable	0	No usable readings for 45+ minutes. Assessment is paused. Missing data is not treated as normal.	Q004	info	recorded	03-12-2026 21:10	03-12-2026 21:12	Reviewed, no action needed		10
